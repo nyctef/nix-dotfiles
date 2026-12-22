@@ -93,10 +93,10 @@
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
-  # environment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
       vim
-  #   wget
-  # ];
+      wget
+  ];
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
