@@ -97,6 +97,7 @@
   environment.systemPackages = with pkgs; [
       vim
       wget
+      spotify
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
