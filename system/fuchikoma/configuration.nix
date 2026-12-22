@@ -85,8 +85,9 @@
   services.displayManager.autoLogin.enable = true;
   services.displayManager.autoLogin.user = "nyctef";
 
-  # Install firefox.
+  # programs with additional integrations
   programs.firefox.enable = true;
+  programs.steam.enable = true;
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
