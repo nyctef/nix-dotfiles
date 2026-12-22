@@ -101,6 +101,18 @@
 
           extraSpecialArgs = { inherit inputs; };
         };
+        "nyctef@fuchikoma" = home-manager.lib.homeManagerConfiguration {
+          inherit pkgs;
+
+          modules = [
+            ./users/generic.nix
+            {
+              genHome.username = "nyctef";
+            }
+          ];
+
+          extraSpecialArgs = { inherit inputs; };
+        };
         "nyctef@logikoma" = home-manager.lib.homeManagerConfiguration {
           inherit pkgs;
 
@@ -132,6 +144,15 @@
       };
 
       nixosConfigurations = {
+        fuchikoma = lib.nixosSystem {
+          inherit system;
+          modules = [
+            ./system/configuration.nix
+            ./system/fuchikoma/configuration.nix
+          ];
+
+          specialArgs = { inherit inputs; };
+        };
         tachikoma = lib.nixosSystem {
           inherit system;
 
