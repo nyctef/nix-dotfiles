@@ -106,6 +106,7 @@
 
           modules = [
             ./users/generic.nix
+            ./users/gnome.nix
             {
               genHome.username = "nyctef";
             }
