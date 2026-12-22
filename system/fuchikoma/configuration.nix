@@ -21,6 +21,15 @@
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
+  # List packages installed in system profile.
+  # You can use https://search.nixos.org/ to find more packages (and options).
+  environment.systemPackages = with pkgs; [
+      vim
+      wget
+      spotify
+      discord
+  ];
+
   # Enable networking
   networking.networkmanager.enable = true;
 
@@ -91,14 +100,6 @@
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
-
-  # List packages installed in system profile.
-  # You can use https://search.nixos.org/ to find more packages (and options).
-  environment.systemPackages = with pkgs; [
-      vim
-      wget
-      spotify
-  ];
 
   # add an overlay for some files like /bin/bash which random script shebangs might rely on
   services.envfs.enable = true; 
