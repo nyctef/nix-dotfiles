@@ -28,6 +28,7 @@
       wget
       spotify
       discord
+      obsidian
   ];
 
   # Enable networking
