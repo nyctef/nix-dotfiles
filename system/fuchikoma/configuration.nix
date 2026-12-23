@@ -29,6 +29,7 @@
 
       obsidian
       keepassxc
+      pinta
 
       spotify
       discord
@@ -94,6 +95,8 @@
     #  thunderbird
     ];
   };
+
+  services.tailscale.enable = true;
 
   # Enable automatic login for the user.
   services.displayManager.autoLogin.enable = true;
