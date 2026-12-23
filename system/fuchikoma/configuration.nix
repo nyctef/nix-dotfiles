@@ -96,7 +96,12 @@
     ];
   };
 
-  services.tailscale.enable = true;
+  services.tailscale = {
+    enable = true;
+    extraSetFlags = [
+      "--accept-routes"
+    ];
+  };
 
   # Enable automatic login for the user.
   services.displayManager.autoLogin.enable = true;
