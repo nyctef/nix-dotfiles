@@ -35,6 +35,8 @@
         lg = "!git log --graph --abbrev-commit --decorate --date=relative --format=format:'%h%C(reset) - %C(bold green)(%ar)%C(reset) %s%C(reset) %C(bold green)- %an%C(reset)%C(bold yellow)%d%C(reset)' HEAD ^$(git merge-base HEAD origin/main)~3";
         st = "status --untracked-files=all";
         ci = "commit --verbose";
+        cia = "commit --verbose --all";
+        cip = "commit --verbose -p";
         di = "diff --color-words";
         amend = "commit --amend";
         fom = "fetch origin main:main";
