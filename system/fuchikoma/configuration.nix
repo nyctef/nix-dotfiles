@@ -26,9 +26,13 @@
   environment.systemPackages = with pkgs; [
       vim
       wget
+
+      obsidian
+      keepassxc
+
       spotify
       discord
-      obsidian
+      xivlauncher
   ];
 
   # Enable networking
