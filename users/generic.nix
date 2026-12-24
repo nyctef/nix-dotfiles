@@ -102,6 +102,7 @@ in
       wget
       tree
       bc
+      libqalculate # provides qalc cli. TODO: might replace bc?
       fzf
       jq
       file
