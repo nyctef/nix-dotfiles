@@ -29,8 +29,13 @@
   # https://wiki.nixos.org/wiki/NVIDIA
   hardware.graphics.enable = true;
   services.xserver.videoDrivers = [ "nvidia" ];
-  # https://developer.nvidia.com/blog/nvidia-transitions-fully-towards-open-source-gpu-kernel-modules/
-  hardware.nvidia.open = true;
+  hardware.nvidia = {
+    # https://developer.nvidia.com/blog/nvidia-transitions-fully-towards-open-source-gpu-kernel-modules/
+    open = true;
+    # attempt to fix problems where everything breaks after suspend
+    # this should tell nvidia to save GPU memory during a suspend
+    powerManagement.enable = true;
+  };
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
